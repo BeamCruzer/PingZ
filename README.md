@@ -47,10 +47,6 @@ Check the schematic for connector pin order, voltage levels and exact signal ass
 
 No PingZ-specific Arduino library or test sketch was present in the Drive project folder when this repository was prepared. Add application firmware and board-specific test sketches as they become available.
 
-## 📸 Project images
-
-![Assembled PingZ boards](images/assembled-boards.jpg)
-
 ## 🧠 Project context
 
 PingZ was designed as an educational electronics platform with accessible connections for display, audio, touch and actuation. The project work covered schematic interpretation, PCB design, component placement, routing considerations, assembly planning and prototype testing.
