@@ -46,12 +46,10 @@ Check the schematic for connector pin order, voltage levels and exact signal ass
 
 1. Open the [schematic](hardware/schematic.pdf) and identify the power input, programming header and peripheral connectors.
 2. Inspect the [PCB artwork](hardware/pcb.pdf) for component placement and board orientation.
-3. Connect a compatible 3.3 V USB-to-UART adapter to the UART programming interface. Cross TX and RX, and connect ground.
+3. Connect a compatible 3.3 V USB-to-UART adapter to the UART programming interface.
 4. Confirm the battery polarity and supply voltage from the schematic before powering the board.
 5. Upload firmware for the ESP32-WROOM-32 using Arduino IDE or ESP-IDF. Select the appropriate ESP32 Dev Module target and the serial port connected to the UART adapter.
 6. Add peripherals one at a time, checking their supply voltage and connector pin order before use.
-
-No PingZ-specific Arduino library or test sketch was present in the Drive project folder when this repository was prepared. Add application firmware and board-specific test sketches as they become available.
 
 ## 🧠 Project context
 
