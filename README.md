@@ -4,6 +4,12 @@ PingZ is a compact ESP32-WROOM-32 controller board developed during my electroni
 
 ![Assembled PingZ boards](images/assembled-boards.jpg)
 
+## About PingZ
+
+PingZ is the compact control board for an interactive educational robot. The ESP32-WROOM-32 coordinates a 1.3-inch OLED, an INMP441 digital microphone, a MAX98357A I²S audio output and two servo interfaces. A touch connector gives the robot a simple user input. Its single-cell Li-ion charging and management stage supports portable use, while the UART header provides programming and serial diagnostics.
+
+The board was developed as a practical PCB design at StepSTEM, with attention to connector access, component placement and routing. The schematic and EasyEDA source in this repository provide the exact electrical connections. The photograph shows assembled prototypes.
+
 ## 📌 Features
 
 - ESP32-WROOM-32 controller with UART programming interface
