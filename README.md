@@ -23,7 +23,9 @@ The board was developed as a practical PCB design at StepSTEM, with attention to
 
 ## 🔌 Circuit diagram and PCB
 
-[![PingZ schematic overview](images/schematic.png)](hardware/schematic.pdf)
+[![PingZ original schematic rendered from the PDF](images/schematic.png)](hardware/schematic.pdf)
+
+Schematic preview rendered directly from the [original PDF](hardware/schematic.pdf). Open the PDF for a zoomable view of the exact circuit and component labels.
 
 [Full schematic](hardware/schematic.pdf) · [PCB artwork and 3D views](hardware/pcb.pdf) · [EasyEDA project source](hardware/PingZ_EasyEDA.epro2)
 
